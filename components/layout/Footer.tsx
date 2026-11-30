@@ -36,7 +36,7 @@ export default function Footer() {
             <Link href="/" className="text-2xl font-extrabold tracking-tight text-brand-red">
               ulas<span className="text-brand-ink">.</span>
             </Link>
-            <p className="mt-3 max-w-xs text-xs leading-relaxed text-brand-muted">
+            <p className="mt-3 max-w-xs text-sm leading-relaxed text-brand-muted">
               Unit Layanan Aduan Surakarta — kanal resmi warga untuk
               menyampaikan laporan dan aspirasi kepada Pemerintah Kota Surakarta.
             </p>
@@ -44,13 +44,13 @@ export default function Footer() {
 
           {columns.map((col) => (
             <div key={col.title}>
-              <h4 className="text-xs font-bold tracking-wider text-brand-ink">{col.title}</h4>
+              <h4 className="text-sm font-bold tracking-wider text-brand-ink">{col.title}</h4>
               <ul className="mt-4 space-y-2.5">
                 {col.links.map((link) => (
                   <li key={link.label}>
                     <Link
                       href={link.href}
-                      className="text-sm text-brand-muted transition-colors hover:text-brand-red"
+                      className="text-base text-brand-muted transition-colors hover:text-brand-red"
                     >
                       {link.label}
                     </Link>
@@ -61,7 +61,7 @@ export default function Footer() {
           ))}
         </div>
 
-        <div className="mt-12 border-t border-brand-line pt-6 text-center text-xs text-brand-muted">
+        <div className="mt-12 border-t border-brand-line pt-6 text-center text-sm text-brand-muted">
           Pemerintah Kota Surakarta | ULAS
         </div>
       </div>

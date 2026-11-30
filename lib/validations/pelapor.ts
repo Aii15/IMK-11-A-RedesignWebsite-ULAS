@@ -1,7 +1,10 @@
 import { z } from "zod";
 
 export const dataPelaporSchema = z.object({
-  nama: z.string().min(3, "Nama minimal 3 karakter"),
+  nama: z
+    .string()
+    .min(3, "Nama minimal 3 karakter")
+    .max(100, "Nama maksimal 100 karakter"),
   jenisKelamin: z.enum(["Laki-laki", "Perempuan"], {
   error: "Pilih jenis kelamin",
 }),

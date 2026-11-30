@@ -13,7 +13,10 @@ export default function HomePage() {
       <Navbar />
       <Hero />
 
-      <div id="lacak-aduan" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div
+        id="lacak-aduan"
+        className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 sm:pb-20 lg:px-8 lg:pb-24"
+      >
         <LacakAduan />
       </div>
 
